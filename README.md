@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohamed Ehab</h1>
-<h3 align="center">AI Student | Aspiring Data Analyst | Python Enthusiast</h3>
+<h3 align="center">AI Student | Aspiring Data Analyst and Data Science and Machine Learning </h3>
 
 ---
 
@@ -7,14 +7,15 @@
 
 🎓 I'm a student at the **Faculty of Artificial Intelligence**.
 
-📊 Currently focusing on building my skills in **Data Science** and **Data Analysis**.
+📊 Currently focusing on building my skills in **Problem Solving** **Data Science** and **Data Analysis**.
 
-🐍 I have learned **Python** and worked with important data analysis libraries such as:
+🐍 I have learned **C++**, **Python** and worked with important data analysis libraries such as:
 
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- sklearn
 
 📚 Currently learning:
 
